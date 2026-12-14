@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulaire de Reconnaissance – Programmation Informatique | Exaucé Ngokon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <div class="badge">Évaluation diagnostique & Orientation</div>
+    <h1>FORMULAIRE DE RECONNAISSANCE</h1>
+    <p class="subtitle">DÉMARRAGE D’UNE FORMATION EN PROGRAMMATION INFORMATIQUE</p>
+    <p class="trainer-tag">Formateur : <strong>Exaucé Ngokon</strong></p>
+  </header>
+
+  <div class="objectif-box">
+    <strong>Objectif :</strong> Identifier tes connaissances de départ, tes moyens disponibles et tes objectifs. <em>Ce questionnaire n’est pas un examen éliminatoire.</em>
+  </div>
+
+  <div class="progress-wrapper">
+    <div class="progress-info">
+      <span>Progression du formulaire</span>
+      <span id="progress-text">0%</span>
+    </div>
+    <div class="progress-bar">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+  </div>
+
+  <form id="reconnaissanceForm">
+
+    <!-- PARTIE 1 -->
+    <div class="section">
+      <h2 class="section-title"><span>1</span> Partie 1 – Informations personnelles</h2>
+
+      <div class="grid-2">
+        <div class="field">
+          <label class="q-label" for="nom">1. Nom et prénom :</label>
+          <input type="text" id="nom" name="nom" placeholder="Ex. : Jean Dupont" required />
+        </div>
+        <div class="field">
+          <label class="q-label" for="age">2. Âge :</label>
+          <input type="number" id="age" name="age" min="8" max="99" placeholder="Ex. : 20" required />
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label class="q-label" for="telephone">Téléphone / WhatsApp :</label>
+          <input type="tel" id="telephone" name="telephone" placeholder="Ex. : +242 06 000 00 00" />
+        </div>
+        <div class="field">
+          <label class="q-label" for="email">Adresse e-mail / Ville :</label>
+          <input type="text" id="email" name="email" placeholder="Ex. : nom@email.com - Brazzaville" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="q-label">3. Niveau d’études :</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="etudes" value="Primaire" /> Primaire</label>
+          <label class="option-card"><input type="radio" name="etudes" value="Secondaire" /> Secondaire</label>
+          <label class="option-card"><input type="radio" name="etudes" value="Baccalauréat" /> Baccalauréat</label>
+          <label class="option-card"><input type="radio" name="etudes" value="Université" /> Université</label>
+          <label class="option-card"><input type="radio" name="etudes" value="Autre" /> Autre</label>
+        </div>
+        <div style="margin-top: 10px;">
+          <input type="text" id="etudes_autre" name="etudes_autre" placeholder="Si Autre, précisez ici..." />
+        </div>
+      </div>
+    </div>
+
+    <!-- PARTIE 2 -->
+    <div class="section">
+      <h2 class="section-title"><span>2</span> Partie 2 – Connaissances informatiques & Matériel</h2>
+
+      <div class="field">
+        <label class="q-label">4. As-tu déjà appris la programmation ?</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="deja_appris" value="Non, jamais" /> Non, jamais</label>
+          <label class="option-card"><input type="radio" name="deja_appris" value="Oui, quelques notions" /> Oui, quelques notions</label>
+          <label class="option-card"><input type="radio" name="deja_appris" value="Oui, j’ai déjà pratiqué" /> Oui, j’ai déjà pratiqué</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="q-label">5. Possèdes-tu un ordinateur ?</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="ordinateur" value="Oui (PC portable ou bureau)" /> Oui (PC portable ou bureau)</label>
+          <label class="option-card"><input type="radio" name="ordinateur" value="Non" /> Non</label>
+          <label class="option-card"><input type="radio" name="ordinateur" value="Smartphone uniquement" /> Smartphone uniquement</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="q-label">6. Quels langages connais-tu ? <em>(Plusieurs choix possibles)</em></label>
+        <div class="options-grid">
+          <label class="option-card"><input type="checkbox" name="langages" value="Aucun" /> Aucun</label>
+          <label class="option-card"><input type="checkbox" name="langages" value="HTML/CSS" /> HTML / CSS</label>
+          <label class="option-card"><input type="checkbox" name="langages" value="JavaScript" /> JavaScript</label>
+          <label class="option-card"><input type="checkbox" name="langages" value="Python" /> Python</label>
+          <label class="option-card"><input type="checkbox" name="langages" value="Autres / Plusieurs" /> Autres / Plusieurs</label>
+        </div>
+        <div style="margin-top: 10px;">
+          <input type="text" id="langages_precisions" name="langages_precisions" placeholder="Précisez les autres langages connus (ex. : PHP, C, Java)..." />
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="q-label">7. As-tu accès à Internet ?</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="internet" value="Oui (régulier)" /> Oui (régulier)</label>
+          <label class="option-card"><input type="radio" name="internet" value="Parfois" /> Parfois (forfait mobile / cyber)</label>
+          <label class="option-card"><input type="radio" name="internet" value="Non" /> Non</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- PARTIE 3 -->
+    <div class="section">
+      <h2 class="section-title"><span>3</span> Partie 3 – Objectifs de formation</h2>
+
+      <div class="field">
+        <label class="q-label">8. Pourquoi souhaites-tu apprendre la programmation ? <em>(Plusieurs choix possibles)</em></label>
+        <div class="options-grid">
+          <label class="option-card"><input type="checkbox" name="objectifs" value="Créer des sites web" /> Créer des sites web</label>
+          <label class="option-card"><input type="checkbox" name="objectifs" value="Développer des applications" /> Développer des applications</label>
+          <label class="option-card"><input type="checkbox" name="objectifs" value="Créer des logiciels" /> Créer des logiciels</label>
+          <label class="option-card"><input type="checkbox" name="objectifs" value="Apprendre la cybersécurité" /> Apprendre la cybersécurité</label>
+          <label class="option-card"><input type="checkbox" name="objectifs" value="Devenir développeur professionnel" /> Devenir développeur professionnel</label>
+          <label class="option-card"><input type="checkbox" name="objectifs" value="Découvrir l’informatique" /> Découvrir l’informatique</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="q-label">9. Quel est ton niveau de motivation ?</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="motivation" value="Très motivé(e)" /> Très motivé(e)</label>
+          <label class="option-card"><input type="radio" name="motivation" value="Motivé(e)" /> Motivé(e)</label>
+          <label class="option-card"><input type="radio" name="motivation" value="Moyennement motivé(e)" /> Moyennement motivé(e)</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="q-label">Disponibilités et format souhaité :</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="checkbox" name="dispo" value="En semaine" /> En semaine</label>
+          <label class="option-card"><input type="checkbox" name="dispo" value="Le week-end" /> Le week-end</label>
+          <label class="option-card"><input type="checkbox" name="dispo" value="En soirée" /> En soirée</label>
+          <label class="option-card"><input type="checkbox" name="dispo" value="Présentiel ou En ligne" /> Présentiel ou En ligne</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="q-label" for="attentes">10. Qu’attends-tu de cette formation ?</label>
+        <textarea id="attentes" name="attentes" rows="3" placeholder="Décris brièvement tes attentes, projets ou objectifs personnels..."></textarea>
+      </div>
+    </div>
+
+    <!-- PARTIE 4 -->
+    <div class="section">
+      <h2 class="section-title"><span>4</span> Partie 4 – Test de reconnaissance (Auto-corrigé)</h2>
+      <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 16px;">
+        <strong>Consigne :</strong> Coche une seule réponse par question. Si tu ne connais pas la réponse, laisse la question vide. Le but est de connaître ton niveau actuel.
+      </p>
+
+      <div class="quiz-item" data-correct="a" data-explanation="La programmation consiste à écrire des instructions compréhensibles par une machine pour exécuter des tâches.">
+        <label class="q-label">1. Qu’est-ce que la programmation informatique ?</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="q1" value="a" /> L’art de donner des instructions à un ordinateur</label>
+          <label class="option-card"><input type="radio" name="q1" value="b" /> La réparation des téléphones</label>
+          <label class="option-card"><input type="radio" name="q1" value="c" /> La navigation sur Internet</label>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-item" data-correct="b" data-explanation="Un ordinateur est une machine électronique conçue pour recevoir, traiter et stocker des données.">
+        <label class="q-label">2. À quoi sert un ordinateur ?</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="q2" value="a" /> Uniquement à jouer</label>
+          <label class="option-card"><input type="radio" name="q2" value="b" /> À traiter et stocker des informations</label>
+          <label class="option-card"><input type="radio" name="q2" value="c" /> Uniquement à regarder des vidéos</label>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-item" data-correct="a" data-explanation="HTML (HyperText Markup Language) définit la structure et le contenu d'une page web (titres, paragraphes, images).">
+        <label class="q-label">3. À quoi sert principalement HTML ?</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="q3" value="a" /> À structurer le contenu d’une page web</label>
+          <label class="option-card"><input type="radio" name="q3" value="b" /> À protéger l’ordinateur contre les virus</label>
+          <label class="option-card"><input type="radio" name="q3" value="c" /> À créer un réseau Wi-Fi</label>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-item" data-correct="a" data-explanation="JavaScript apporte du dynamisme et de l'interactivité aux pages web (boutons, animations, calculs en direct).">
+        <label class="q-label">4. À quoi sert JavaScript dans le développement web ?</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="q4" value="a" /> À rendre les pages web interactives</label>
+          <label class="option-card"><input type="radio" name="q4" value="b" /> À nettoyer un ordinateur</label>
+          <label class="option-card"><input type="radio" name="q4" value="c" /> À remplacer Internet</label>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-item" data-correct="a" data-explanation="Un algorithme est une méthode logique composée d'étapes ordonnées permettant d'aboutir à un résultat.">
+        <label class="q-label">5. Qu’est-ce qu’un algorithme ?</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="q5" value="a" /> Une suite d’instructions pour résoudre un problème</label>
+          <label class="option-card"><input type="radio" name="q5" value="b" /> Un composant matériel</label>
+          <label class="option-card"><input type="radio" name="q5" value="c" /> Un réseau social</label>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-item" data-correct="b" data-explanation="CSS (Cascading Style Sheets) gère les couleurs, polices, marges et la mise en page visuelle d'un site web.">
+        <label class="q-label">6. Quel langage complète HTML pour mettre en forme le design d’un site ?</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="q6" value="a" /> Excel</label>
+          <label class="option-card"><input type="radio" name="q6" value="b" /> CSS</label>
+          <label class="option-card"><input type="radio" name="q6" value="c" /> Bluetooth</label>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="quiz-item" data-correct="a" data-explanation="Une variable agit comme une boîte étiquetée dans la mémoire de l'ordinateur pour conserver une donnée.">
+        <label class="q-label">7. En programmation, à quoi sert une variable ?</label>
+        <div class="options-grid">
+          <label class="option-card"><input type="radio" name="q7" value="a" /> À stocker une information en mémoire</label>
+          <label class="option-card"><input type="radio" name="q7" value="b" /> À refroidir le processeur</label>
+          <label class="option-card"><input type="radio" name="q7" value="c" /> À imprimer un document</label>
+        </div>
+        <div class="quiz-feedback"></div>
+      </div>
+
+      <div class="score-banner" id="scoreBanner">
+        <div>
+          <div style="font-size: 0.85rem; opacity: 0.85;">RÉSULTAT DU TEST DE RECONNAISSANCE</div>
+          <div id="scoreRecommendation" style="font-size: 0.95rem; margin-top: 4px;"></div>
+        </div>
+        <div class="score-number" id="scoreValue">0 / 7</div>
+      </div>
+
+      <div class="grid-2" style="margin-top: 20px;">
+        <div class="field">
+          <label class="q-label" for="sig_apprenant">Signature de l’apprenant :</label>
+          <input type="text" id="sig_apprenant" name="sig_apprenant" placeholder="Nom et signature" />
+        </div>
+        <div class="field">
+          <label class="q-label" for="date_eval">Date :</label>
+          <input type="date" id="date_eval" name="date_eval" />
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button type="button" class="btn btn-primary" onclick="corrigerTest()">✅ Corriger & Voir mon niveau</button>
+      <button type="button" class="btn btn-whatsapp" onclick="envoyerWhatsApp()">💬 Envoyer à Exaucé Ngokon</button>
+      <button type="button" class="btn btn-export" onclick="exporterCSV()">📊 Exporter en CSV</button>
+      <button type="button" class="btn btn-secondary" onclick="window.print()">🖨️ Imprimer / PDF</button>
+      <button type="reset" class="btn btn-outline" onclick="reinitialiserFormulaire()">🔄 Réinitialiser</button>
+    </div>
+
+  </form>
+
+  <footer>
+    Formulaire de reconnaissance – Programmation informatique | Formation encadrée par <strong>Exaucé Ngokon</strong> (+242 06 848 09 83)
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
